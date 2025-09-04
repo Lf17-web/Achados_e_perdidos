@@ -1,0 +1,394 @@
+/*Página index*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#b1 {
+    background-color: gray;
+}
+
+body {
+    background-color: rgb(211, 208, 208);
+}
+
+.cabeçalho {
+    background-color: black;
+    width: 100vw;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    position: fixed;
+    display: flex;
+}
+
+.slogan {
+    flex: 8%;
+    justify-content: center;
+    align-content: center;
+    flex-grow: 1;
+    height: 25vh;
+}
+
+.Título {
+    text-align: center;
+    font-size: 5vw;
+    color: white;
+    flex: 75%;
+    justify-content: center;
+    align-content: center;
+    flex-grow: 1;
+    height: 25vh;
+}
+
+.servico {
+    background-color: rgb(228, 97, 10);
+    text-decoration: none;
+    color: black;
+    font-size: 3.3vw;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    margin-left: 25vw;
+    margin-right: 25vw;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.fale_conosco {
+    background-color: rgb(228, 97, 10);
+    text-decoration: none;
+    color: black;
+    font-size: 3vw;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    margin-left: 25vw;
+    margin-right: 25vw;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.Sobre_a_equipe {
+    background-color: rgb(228, 97, 10);
+    text-decoration: none;
+    color: black;
+    font-size: 3vw;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    margin-left: 25vw;
+    margin-right: 25vw;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.servico:hover,
+.fale_conosco:hover,
+.Sobre_a_equipe:hover {
+    background-color: rgb(28, 106, 106)
+}
+
+.servico:active,
+.fale_conosco:active,
+.Sobre_a_equipe:active {
+    background-color: rgb(31, 52, 52);
+}
+
+/* Propostas */
+.menu1 {
+    background-color: rgb(228, 97, 10);
+    color: black;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    font-size: clamp(20px, 2vw, 40px);
+    margin-left: 30vw;
+    margin-right: 30VW;
+}
+
+.menu1:hover {
+    background-color: rgb(28, 106, 106)
+}
+
+.menu1:active {
+    background-color: rgb(31, 52, 52);
+}
+
+#int {
+    border: 2px black solid;
+    flex: 30%;
+    flex-grow: 1;
+    height: 50vh;
+    font-size: clamp(12px, 2.2vw, 20px);
+    margin-left: 2vw;
+    background-color: rgb(106, 106, 224);
+    flex-flow: row wrap;
+}
+
+#pro {
+    border: 2px black solid;
+    flex: 30%;
+    flex-grow: 1;
+    height: 50vh;
+    font-size: clamp(10px, 1vw, 25px);
+    margin-left: 2vw;
+    background-color: rgb(200, 84, 84);
+    flex-flow: row wrap;
+}
+
+#con {
+    border: 2px black solid;
+    flex: 30%;
+    flex-grow: 1;
+    height: 50vh;
+    font-size: clamp(12px, 2.5vw, 20px);
+    margin-left: 2vw;
+    margin-right: 2vw;
+    background-color: rgb(184, 184, 65);
+    flex-flow: row wrap;
+}
+
+ul {
+    list-style: none;
+}
+
+#objetivos {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-content: flex-start;
+}
+
+#fts {
+    display: flex;
+
+}
+
+#img1 {
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-content: flex-start;
+    flex: 30%;
+    height: auto;
+    margin-left: 2vw;
+}
+
+#img2 {
+    margin-left: 1vw;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-content: flex-start;
+    flex: 30%;
+    height: auto;
+}
+
+#img3 {
+    margin-left: 1vw;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-content: flex-start;
+    flex: 30%;
+    height: auto;
+    margin-right: 2vw;
+}
+
+
+
+/* Sobre a equipe */
+.foto1 {
+    flex: 1;
+    max-width: 19.7%;
+    height: auto;
+    margin-left: 10.5vw;
+    flex-grow: 1;
+    justify-content: space-around;
+    align-content: center;
+    flex-flow: row nowrap;
+}
+
+.foto2 {
+    flex: 1;
+    max-width: 19.7%;
+    height: auto;
+    margin-left: 10.5vw;
+    flex-grow: 1;
+    justify-content: space-around;
+    align-content: center;
+    flex-flow: row nowrap;
+}
+
+.foto3 {
+    flex: 1;
+    max-width: 19.7%;
+    height: auto;
+    margin-left: 10.5vw;
+    flex-grow: 1;
+    justify-content: space-around;
+    align-content: center;
+    flex-flow: row nowrap;
+}
+
+#fotos {
+    display: flex;
+}
+
+#infos {
+    display: flex;
+}
+
+#info1 {
+    background-color: rgb(177, 20, 20);
+    margin-left: 10.5vw;
+    width: 19.55vw;
+    height: 50vh;
+    font-size: clamp(11px, 2.2vw, 15px);
+}
+
+#info2 {
+    background-color: rgb(65, 65, 191);
+    margin-left: 10.5vw;
+    width: 19.55vw;
+    height: 50vh;
+    font-size: clamp(11px, 2.2vw, 15px);
+}
+
+#info3 {
+    background-color: rgb(163, 163, 72);
+    margin-left: 10.5vw;
+    width: 19.55vw;
+    height: 50vh;
+    font-size: clamp(11px, 2.2vw, 15px);
+}
+
+.menu2 {
+    background-color: rgb(228, 97, 10);
+    color: black;
+    text-decoration: none;
+    padding-top: 2.5vh;
+    padding-bottom: 2.5vh;
+    font-size: 150%;
+    margin-left: 30vw;
+    margin-right: 30vw;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.menu2:hover {
+    background-color: rgb(28, 106, 106)
+}
+
+.menu2:active {
+    background-color: rgb(31, 52, 52);
+}
+
+/* Fale conosco */
+#frase {
+    text-align: center;
+    font-size: 160%;
+}
+
+#quadro {
+    background-color: rgb(11, 11, 94);
+    color: white;
+    flex: 1;
+    width: 1vw;
+    height: auto;
+    display: flex;
+    flex-grow: 1;
+    flex-flow: column nowrap;
+    justify-content: flex-start;
+}
+
+#nome,
+#email,
+#telefone {
+    background-color: rgb(192, 190, 190);
+    max-width: 50%;
+    height: auto;
+    font-size: clamp(30px, 1vw, 20px);
+    text-align: center;
+    margin-right: 18vw;
+
+}
+
+.etiqueta {
+    font-size: clamp(30px, 3vw, 100px);
+    margin-right: 13vw;
+}
+.etiqueta2 {
+    font-size: clamp(30px, 3vw, 100px);
+    margin-right: 13vw;
+}
+.outro {
+    background-color: rgb(192, 190, 190);
+    margin-right: 40vw;
+    max-width: 50%;
+    height: auto;
+    font-size: clamp(20px, 2vw, 10px);
+
+}
+
+textarea {
+    min-width: 250px;
+    max-width: 250px;
+    min-height: 500px;
+    max-height: 500px;
+    resize: both;
+}
+
+#enviar {
+    padding-top: 1.5vh;
+    padding-bottom: 1.5vh;
+    font-size: 150%;
+    background-color: green;
+    color: white;
+    justify-content: center;
+    margin-left: 10vw;
+    margin-right: 10vw;
+    margin-top: 2vh;
+}
+
+#enviar:hover {
+    background-color: rgb(12, 73, 12);
+}
+
+#enviar:active {
+    background-color: rgb(56, 85, 56);
+}
+
+#fale_conosco {
+    display: flex;
+    flex-flow: column;
+}
+
+#contatos {
+    font-size: clamp(16px, 2.5vw, 100px);
+    margin-left: 1vw;
+    display: flex;
+    flex-flow: column wrap;
+}
+
+.menu3 {
+    background-color: rgb(228, 97, 10);
+    color: black;
+    text-decoration: none;
+    justify-content: center;
+    text-align: center;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    font-size: 150%;
+    margin-left: 30vw;
+    margin-right: 30vw;
+}
+
+.menu3:hover {
+    background-color: rgb(28, 106, 106)
+}
+
+.menu3:active {
+    background-color: rgb(31, 52, 52);
+}

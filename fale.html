@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" href="Imagens/logo_iftm.png">
+    <title>Achados e perdidos</title>
+</head>
+
+<body>
+    <!--Cabeçalho-->
+    <div class="cabeçalho">
+        <img src="Imagens/logo_iftm.png" class="slogan" height="139vh" width="220vw">
+        <h1 class="Título">ACHADOS E PERDIDOS</h1>
+    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1 id="frase">Aqui você poderá enviar um relato de item perdido no formulário abaixo ou entrar em contato com algum
+        integrante
+    </h1>
+    <div id="fale_conosco">
+        <div id="formulários">
+            <form action="https://formspree.io/f/mvgbvgpv" method="post"><br>
+                <fieldset id="quadro">
+                    <label for="nome" class="etiqueta">Digite o seu nome</label><br>
+                    <input type="text" name="nome" id="nome" required placeholder="Nome" autofocus><br>
+                    <label for="email" class="etiqueta">Digite o seu email</label><br>
+                    <input type="email" name="email" id="email" placeholder="Email" required><br>
+                    <label for="telefone" class="etiqueta">Digite o seu telefone</label><br>
+                    <input type="tel" name="telefone" id="telefone" placeholder="Telefone" required><br>
+                    <label for="objeto" class="etiqueta2">Como foi a situação?</label><br>
+                    <input type="radio" name="objeto" class="objeto" value="Perdi um item" required>
+                    <span>Perdi um item</span> <br>
+                    <input type="radio" name="objeto" class="objeto" value="Encontrei um item perdido" required>
+                    <span>Encontrei um item perdido</span> <br>
+                    <label for="item" class="etiqueta2">Que tipo de objeto era?</label><br>
+                    <input type="radio" name="item" class="item" value="Celular" required>
+                    <span>Celular</span><br>
+                    <input type="radio" name="item" class="item" value="Garrafa" required>
+                    <span>Garrafa</span> <br>
+                    <input type="radio" name="item" class="item" value="Blusa de frio" required>
+                    <span>Blusa de frio</span><br>
+                    <input type="radio" name="item" class="item" value="Caderno" required>
+                    <span>Caderno</span><br>
+                    <input type="radio" name="item" class="item" value="Estojo" required>
+                    <span>Estojo</span><br>
+                    <input type="radio" name="item" class="item" value="Outro" required>
+                    <span>Outro</span>
+                    <input type="text" name="outro_item" class="outro" placeholder="Qual?"><br><br>
+                    <label for="texto" class="etiqueta">Descreva abaixo</label><br>
+                    <textarea name="texto" id="texto" required></textarea><br><br><br><br><br>
+                    <input type="submit" name="enviar" id="enviar" value="Enviar">
+                </fieldset>
+            </form>
+        </div>
+        <div id="contatos"><br>
+            <p>Contatos e redes sociais</p><br><br>
+            <p>Senna:</p>
+            <p>Telefone: (34)99182-9312</p>
+            <p>Email: nandosilvasenna@gmail.com</p>
+            <p>Instagram: @luiz.senna_17</p><br>
+            <p>Victoria:</p>
+            <p>Telefone: (34)99155-1402</p>
+            <p>Discord: @Vic_Mary</p>
+            <p>Instagram: @victoriamalvess</p>
+            <p>Email: victoriamaryalvesm@gmail.com</p><br>
+            <p>Felipe:</p>
+            <p>Discord: @Tirpitz</p>
+            <p>Email: felipetoledo701@gmail.com</p><br><br><br><br><br><br><br>
+            <a href="index.html" class="menu3">Voltar ao menu</a>
+        </div>
+
+    </div>
+</body>
+
+</html>
